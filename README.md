@@ -19,7 +19,7 @@ An interactive Power BI dashboard analyzing vehicle revenue, average pricing, de
 
 ## How to View
 1. Clone or download this repository.
-2. Open <a href= "https://github.com/Jamiu-creator/ANALYSIS-ON-CAR-PRICES-PREDICTION/blob/main/Car%20Dataset%20Project%20Dashboard.pbix)">View PowerBI report</a> in **Power BI Desktop**.
+2. Open <a href= "https://github.com/Jamiu-creator/ANALYSIS-ON-CAR-PRICES-PREDICTION/blob/main/Car%20Dataset%20Project%20Dashboard.pbix)">PowerBI report</a> in **Power BI Desktop**.
 3. Use the **Year**, **Brand**, **Model**, and **Parameter** slicers to explore segments.
 
 ## Notes & Next Improvements
